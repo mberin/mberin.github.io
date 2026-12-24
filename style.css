@@ -888,3 +888,16 @@ svg {
 .msg-btn:hover, .msg-btn:focus-visible { transform: translateY(-3px) scale(1.08); filter: brightness(1.1); }
 .msg-btn:active { transform: scale(.96); }
 @media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
+.faq { padding: 4em 1.25em; max-width: 50em; margin: 0 auto; color: #1e1b42; interpolate-size: allow-keywords; }
+.faq h2 { text-align: center; font-size: clamp(1.8em, 5vw, 3em); margin-bottom: 1em; }
+.faq details { border-bottom: 1px solid rgba(93, 79, 255, 0.25); }
+.faq summary { display: flex; justify-content: space-between; align-items: center; gap: 1em; padding: 1.2em 0; font-weight: 700; cursor: pointer; list-style: none; transition: color .2s ease; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.6em; font-weight: 400; line-height: 1; color: #5d4fff; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq summary:hover { color: #5d4fff; }
+.faq p { padding-bottom: 1.2em; line-height: 1.6; overflow-wrap: anywhere; }
+.faq a { color: #5d4fff; }
+.faq details::details-content { height: 0; overflow: clip; transition: height .25s ease, content-visibility .25s allow-discrete; }
+.faq details[open]::details-content { height: auto; }
+@media (prefers-reduced-motion: reduce) { .faq summary, .faq details::details-content { transition: none; } }
