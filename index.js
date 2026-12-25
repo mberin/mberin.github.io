@@ -95,3 +95,29 @@ document.addEventListener('click', function(e) {
         bookDialog.close();
     }
 });
+
+// Mobile menu: side panel with the close button on the upper right and Book Now at the bottom.
+const menuStyle = document.createElement('style');
+menuStyle.textContent = `
+    body:has(.small-nav.showNav) .msg-btn { display: none; }
+    .small-nav { box-sizing: border-box; width: 75%; right: -100%; height: 100vh; height: 100dvh; padding: 20px; overflow-y: auto; }
+    .small-nav.showNav { right: 0; box-shadow: 0 0 0 100vmax rgba(30, 27, 66, .5); }
+    .small-nav .fa-xmark { align-self: flex-end; font-size: 2em; cursor: pointer; }
+    .small-nav .sidebar { flex: 1; height: auto; padding: 0; }
+    .small-nav .sidebar li { font-size: 1.8em; padding: 14px 0; }
+    .small-nav .side-book { flex-shrink: 0; width: 100%; padding: 16px; font-size: 1.3em; color: white; font-weight: 800; cursor: pointer; }
+`;
+document.head.appendChild(menuStyle);
+
+const sideBook = document.createElement('button');
+sideBook.className = 'book side-book';
+sideBook.textContent = 'Book Now';
+sidebar.appendChild(sideBook);
+
+// Close the menu after choosing something in it, or when tapping outside it.
+document.addEventListener('click', function(e) {
+    const inside = e.target.closest('.small-nav');
+    if (e.target.closest('.small-nav a, .side-book') || (!inside && !e.target.closest('.fa-bars'))) {
+        sidebar.classList.remove('showNav');
+    }
+});
