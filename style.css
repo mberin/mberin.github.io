@@ -930,3 +930,6 @@ svg {
 @media screen and (max-width: 932px) {
     .faq summary { font-size: 1.15em; }
 }
+
+.learn-more { background-color: white; color: #5d4fff; border: 2px solid rgba(93, 79, 255, .35); box-shadow: none; transition: background-color .25s ease, color .25s ease, border-color .25s ease; }
+.learn-more:hover, .learn-more:focus-visible, .learn-more:active { background-color: #5d4fff; color: white; border-color: #5d4fff; }
