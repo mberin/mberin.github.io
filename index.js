@@ -146,3 +146,4 @@ headerStyle.textContent = `
     }
 `;
 document.head.appendChild(headerStyle);
+footerStyle.textContent += '@media screen and (max-width: 562px) { footer .img-foot img { width: clamp(180px, 55vw, 240px); height: auto; } }';
