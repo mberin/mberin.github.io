@@ -908,3 +908,5 @@ svg {
 @media screen and (max-width: 562px) {
     .review .title { font-size: clamp(1.8em, 5vw, 3em); }
 }
+
+.learn-more { border-radius: 10px; }
