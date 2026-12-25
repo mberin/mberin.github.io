@@ -901,3 +901,6 @@ svg {
 .faq details::details-content { height: 0; overflow: clip; transition: height .25s ease, content-visibility .25s allow-discrete; }
 .faq details[open]::details-content { height: auto; }
 @media (prefers-reduced-motion: reduce) { .faq summary, .faq details::details-content { transition: none; } }
+@media screen and (min-width: 933px) {
+    .faq summary { font-size: 1.35em; }
+}
