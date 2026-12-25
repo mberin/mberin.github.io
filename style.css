@@ -910,3 +910,7 @@ svg {
 }
 
 .learn-more { border-radius: 10px; }
+
+@media screen and (max-width: 562px) {
+    .home-btn .appoint-btn, .home-btn .service-btn { font-size: clamp(10.56px, 2.95vw, 12.8px); white-space: nowrap; }
+}
