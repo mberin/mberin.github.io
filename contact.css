@@ -663,3 +663,7 @@ iframe {
 .msg-btn:hover, .msg-btn:focus-visible { transform: translateY(-3px) scale(1.08); filter: brightness(1.1); }
 .msg-btn:active { transform: scale(.96); }
 @media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
+
+@media screen and (max-width: 562px) {
+    .contact-header .title { font-size: min(1.8em, 7.2vw); white-space: nowrap; }
+}
