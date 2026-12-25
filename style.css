@@ -904,3 +904,7 @@ svg {
 @media screen and (min-width: 933px) {
     .faq summary { font-size: 1.35em; }
 }
+
+@media screen and (max-width: 562px) {
+    .review .title { font-size: clamp(1.8em, 5vw, 3em); }
+}
