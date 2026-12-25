@@ -507,6 +507,8 @@ svg {
     margin-bottom: 1em;
 }
 
+.review-source { position: absolute; right: 14px; bottom: 12px; padding: 6px 18px; border-radius: 99px; background-color: #ebe9ff; font-size: .9em; font-weight: 700; color: #1e1b42; }
+
 .learn-more-container {
     text-align: left;
     width: 100%;
@@ -923,8 +925,8 @@ svg {
 }
 
 @media screen and (max-width: 562px) {
-    .slider { height: 390px; }
-    .review-card { height: 370px; }
+    .slider { height: 410px; }
+    .review-card { height: 390px; }
 }
 
 @media screen and (max-width: 932px) {

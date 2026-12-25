@@ -60,7 +60,7 @@ bookDialog.className = 'book-dialog';
 bookDialog.setAttribute('aria-label', 'Book an appointment');
 bookDialog.innerHTML = `
     <style>
-        .book-dialog { margin: auto; border: 0; border-radius: 16px; padding: 56px 24px 24px; width: min(320px, 90vw); color: #1e1b42; opacity: 0; transform: translateY(16px) scale(.96); transition: opacity .25s ease, transform .25s ease, display .25s allow-discrete, overlay .25s allow-discrete; }
+        .book-dialog { margin: auto; border: 0; border-radius: 16px; padding: 56px 24px 24px; width: min(340px, 92vw); color: #1e1b42; opacity: 0; transform: translateY(16px) scale(.96); transition: opacity .25s ease, transform .25s ease, display .25s allow-discrete, overlay .25s allow-discrete; }
         .book-dialog[open] { opacity: 1; transform: none; }
         .book-dialog::backdrop { background: rgba(30, 27, 66, 0); transition: background-color .25s ease, display .25s allow-discrete, overlay .25s allow-discrete; }
         .book-dialog[open]::backdrop { background: rgba(30, 27, 66, .55); }
@@ -68,7 +68,7 @@ bookDialog.innerHTML = `
             .book-dialog[open] { opacity: 0; transform: translateY(16px) scale(.96); }
             .book-dialog[open]::backdrop { background: rgba(30, 27, 66, 0); }
         }
-        .book-dialog p { font-size: 1.25em; font-weight: 700; text-align: center; margin: 0 0 16px; }
+        .book-dialog p { white-space: nowrap; font-size: 1.25em; font-weight: 700; text-align: center; margin: 0 0 16px; }
         .book-dialog a { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 10px; padding: 14px; border-radius: 10px; background: #5d4fff; color: #fff; font-weight: 600; text-decoration: none; transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease; }
         .book-dialog a:hover, .book-dialog a:focus-visible { background: #4a3de0; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(93, 79, 255, .35); }
         .book-dialog button { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border: 0; background: none; color: #000; font-size: 1.4rem; cursor: pointer; transition: color .2s ease, transform .2s ease; }
