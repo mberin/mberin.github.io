@@ -937,3 +937,5 @@ svg {
 .learn-more:hover, .learn-more:focus-visible, .learn-more:active { background-color: #5d4fff; color: white; border-color: #5d4fff; }
 
 .service-info .filipino { color: #6b6b7b; font-weight: 600; margin: -8px 0 14px; }
+
+h1.home-main-text { margin: 0; }
