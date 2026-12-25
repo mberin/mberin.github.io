@@ -100,6 +100,7 @@ document.addEventListener('click', function(e) {
 const menuStyle = document.createElement('style');
 menuStyle.textContent = `
     body:has(.small-nav.showNav) .msg-btn { display: none; }
+    body:has(.small-nav.showNav) { cursor: pointer; }
     .small-nav { box-sizing: border-box; width: 75%; right: -100%; height: 100vh; height: 100dvh; padding: 20px; overflow-y: auto; }
     .small-nav.showNav { right: 0; box-shadow: 0 0 0 100vmax rgba(30, 27, 66, .5); }
     .small-nav .fa-xmark { align-self: flex-end; font-size: 2em; cursor: pointer; }
