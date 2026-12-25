@@ -262,13 +262,13 @@ button {
 
 @media screen and (max-width: 562px) {
     :root {
-        font-size: 0.8em;
+        font-size: 0.95em;
     }
 }
 
 @media screen and (max-width: 377px) {
     :root {
-        font-size: 0.6em;
+        font-size: 0.85em;
     }
 }
 
