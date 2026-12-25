@@ -122,3 +122,7 @@ document.addEventListener('click', function(e) {
         sidebar.classList.remove('showNav');
     }
 });
+
+const footerStyle = document.createElement('style');
+footerStyle.textContent = '@media screen and (max-width: 562px) { footer .copyright { font-size: .85em; } }';
+document.head.appendChild(footerStyle);
