@@ -9,24 +9,28 @@
         "id": 2,
         "image": "../img/2.png",
         "name":"Cleaning",
+        "filipino": "Linis",
         "description": "A professional cleaning to remove plaque, tartar, and stains from teeth."
     },
     {
         "id": 3,
         "image": "../img/3.jpg",
         "name":"Tooth Filling",
+        "filipino": "Pasta",
         "description": "A procedure to restore a decayed or damaged tooth using a filling material."
     },
     {
         "id": 4,
         "image": "../img/4.jpg",
         "name":"Tooth Extraction",
+        "filipino": "Bunot",
         "description": "The removal of a tooth from its socket due to decay, damage, or overcrowding."
     },
     {
         "id": 5,
         "image": "../img/5.jpg",
         "name":"Wisdom Tooth Removal",
+        "filipino": "Impacted",
         "description": "Surgical extraction of impacted or problematic wisdom tooth."
     },
     {
@@ -45,12 +49,14 @@
         "id": 8,
         "image": "../img/8.jpg",
         "name":"Complete Denture",
+        "filipino": "Pustiso",
         "description": "A removable set of artificial teeth for patients missing all their natural teeth, providing improved function and aesthetics."
     },
     {
         "id": 9,
         "image": "../img/9.jpg",
         "name":"Partial Denture",
+        "filipino": "Pustiso",
         "description": "A removable dental appliance for patients missing some teeth, designed to fit around existing natural teeth to restore appearance and function."
     },
     {

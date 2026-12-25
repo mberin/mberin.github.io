@@ -29,6 +29,7 @@ const addDataToHTML = () => {
             </div>
             <div class="service-info">
                 <div class="name">${service.name}</div>
+                ${service.filipino ? `<div class="filipino">${service.filipino}</div>` : ''}
                 <div class="description">${service.description}</div>
             </div>
             <div class="learn-more-container">
