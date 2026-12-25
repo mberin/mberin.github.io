@@ -82,7 +82,7 @@ bookDialog.innerHTML = `
         }
     </style>
     <p>How would you like to book?</p>
-    <a href="sms:+639564769968?&body=Appointment"><i class="fa-solid fa-comment-sms"></i> Text us</a>
+    <a href="sms:+639564769968?&body=Hello!%20I%20would%20like%20to%20book%20an%20appointment."><i class="fa-solid fa-comment-sms"></i> Text us</a>
     <a href="tel:+639564769968"><i class="fa-solid fa-phone"></i> Call us</a>
     <a href="https://m.me/m.berindentalclinic" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-messenger"></i> Messenger</a>
     <form method="dialog"><button aria-label="Close"><i class="fa-solid fa-xmark"></i></button></form>`;
