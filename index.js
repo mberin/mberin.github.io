@@ -126,3 +126,23 @@ document.addEventListener('click', function(e) {
 const footerStyle = document.createElement('style');
 footerStyle.textContent = '@media screen and (max-width: 562px) { footer .copyright { font-size: .85em; } }';
 document.head.appendChild(footerStyle);
+
+// Mobile header: bigger logo, with the Facebook link moved into the menu.
+const sideFacebook = document.createElement('a');
+sideFacebook.className = 'side-facebook';
+sideFacebook.href = 'https://www.facebook.com/m.berindentalclinic';
+sideFacebook.target = '_blank';
+sideFacebook.rel = 'noopener';
+sideFacebook.innerHTML = '<i class="fa-brands fa-facebook"></i> Visit us on Facebook';
+sidebar.insertBefore(sideFacebook, sideBook);
+
+const headerStyle = document.createElement('style');
+headerStyle.textContent = `
+    .small-nav .side-facebook { display: flex; justify-content: center; align-items: center; gap: 10px; padding: 16px 0; font-size: 1.1em; font-weight: 700; color: #1e1b42; text-decoration: none; }
+    .small-nav .side-facebook i { color: #5d4fff; font-size: 1.4em; padding: 0; }
+    @media screen and (max-width: 932px) {
+        header .big-nav > a[href*="facebook.com"] { display: none; }
+        header .logo img { width: clamp(140px, 44vw, 190px); height: auto; }
+    }
+`;
+document.head.appendChild(headerStyle);
