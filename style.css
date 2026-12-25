@@ -914,3 +914,10 @@ svg {
 @media screen and (max-width: 562px) {
     .home-btn .appoint-btn, .home-btn .service-btn { font-size: clamp(10.56px, 2.95vw, 12.8px); white-space: nowrap; }
 }
+
+@media screen and (max-width: 562px) {
+    .services .service-header { flex-direction: column; gap: 1.2em; width: 100%; }
+    .service-header .service { width: 100%; text-align: center; }
+    .service-header .book-btn { width: 100%; text-align: center; }
+    .book-btn .service-appoint-btn { display: inline-block; font-size: 1em; padding: 16px 24px; white-space: nowrap; }
+}
