@@ -106,7 +106,7 @@ menuStyle.textContent = `
     .small-nav .fa-xmark { align-self: flex-end; font-size: 2em; cursor: pointer; }
     .small-nav .sidebar { flex: 1; height: auto; padding: 0; }
     .small-nav .sidebar li { font-size: 1.8em; padding: 14px 0; }
-    .small-nav .side-book { flex-shrink: 0; width: 100%; padding: 16px; font-size: 1.3em; color: white; font-weight: 800; cursor: pointer; }
+    .small-nav .side-book { margin: 8px 0 0; flex-shrink: 0; width: 100%; padding: 16px; font-size: 1.3em; color: white; font-weight: 800; cursor: pointer; }
 `;
 document.head.appendChild(menuStyle);
 
@@ -138,7 +138,7 @@ sidebar.insertBefore(sideFacebook, sideBook);
 
 const headerStyle = document.createElement('style');
 headerStyle.textContent = `
-    .small-nav .side-facebook { flex-shrink: 0; width: 100%; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 16px 0; font-size: 1.1em; font-weight: 700; color: #1e1b42; text-decoration: none; }
+    .small-nav .side-facebook { margin: 8px 0 0; flex-shrink: 0; width: 100%; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 16px 0; font-size: 1.1em; font-weight: 700; color: #1e1b42; text-decoration: none; }
     .small-nav .side-facebook i { color: #5d4fff; font-size: 1.4em; padding: 0; }
     @media screen and (max-width: 932px) {
         header .big-nav > a[href*="facebook.com"] { display: none; }
