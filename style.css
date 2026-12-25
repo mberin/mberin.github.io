@@ -926,3 +926,7 @@ svg {
     .slider { height: 390px; }
     .review-card { height: 370px; }
 }
+
+@media screen and (max-width: 932px) {
+    .faq summary { font-size: 1.15em; }
+}
