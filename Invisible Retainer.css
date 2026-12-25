@@ -262,13 +262,13 @@ button {
 
 @media screen and (max-width: 562px) {
     :root {
-        font-size: 0.8em;
+        font-size: 0.95em;
     }
 }
 
 @media screen and (max-width: 377px) {
     :root {
-        font-size: 0.6em;
+        font-size: 0.85em;
     }
 }
 
@@ -614,3 +614,14 @@ h1 {
 
 
  
+
+.msg-btn { transition: transform .2s ease, filter .2s ease; }
+.msg-btn:hover, .msg-btn:focus-visible { transform: translateY(-3px) scale(1.08); filter: brightness(1.1); }
+.msg-btn:active { transform: scale(.96); }
+@media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
+
+.info-container h2 { font-size: 1.5em; }
+
+@media screen and (max-width: 562px) {
+    .info-container .book-text h2 { font-size: min(1.7em, 6.5vw); white-space: nowrap; }
+}

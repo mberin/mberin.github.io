@@ -262,13 +262,13 @@ button {
 
 @media screen and (max-width: 562px) {
     :root {
-        font-size: 0.8em;
+        font-size: 0.95em;
     }
 }
 
 @media screen and (max-width: 377px) {
     :root {
-        font-size: 0.6em;
+        font-size: 0.85em;
     }
 }
 
@@ -663,3 +663,7 @@ iframe {
 .msg-btn:hover, .msg-btn:focus-visible { transform: translateY(-3px) scale(1.08); filter: brightness(1.1); }
 .msg-btn:active { transform: scale(.96); }
 @media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
+
+@media screen and (max-width: 562px) {
+    .contact-header .title { font-size: min(2.1em, 8.2vw); white-space: nowrap; }
+}

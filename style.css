@@ -547,7 +547,7 @@ svg {
 
 @media screen and (max-width: 562px) {
     :root {
-        font-size: 0.8em;
+        font-size: 0.95em;
     }
 
     .listService {
@@ -571,7 +571,7 @@ svg {
 
 @media screen and (max-width: 377px) {
     :root {
-        font-size: 0.6em;
+        font-size: 0.85em;
     }
 
     .description, .footer h3, .subfooter-list li, .home-btn a {
@@ -901,3 +901,32 @@ svg {
 .faq details::details-content { height: 0; overflow: clip; transition: height .25s ease, content-visibility .25s allow-discrete; }
 .faq details[open]::details-content { height: auto; }
 @media (prefers-reduced-motion: reduce) { .faq summary, .faq details::details-content { transition: none; } }
+@media screen and (min-width: 933px) {
+    .faq summary { font-size: 1.35em; }
+}
+
+@media screen and (max-width: 562px) {
+    .review .title { font-size: clamp(1.8em, 5vw, 3em); }
+}
+
+.learn-more { border-radius: 10px; }
+
+@media screen and (max-width: 562px) {
+    .home-btn .appoint-btn, .home-btn .service-btn { font-size: clamp(10.56px, 2.95vw, 12.8px); white-space: nowrap; }
+}
+
+@media screen and (max-width: 562px) {
+    .services .service-header { flex-direction: column; gap: 1.2em; width: 100%; }
+    .service-header .service { width: 100%; text-align: center; }
+    .service-header .book-btn { width: 100%; text-align: center; }
+    .book-btn .service-appoint-btn { display: inline-block; font-size: 1em; padding: 16px 24px; white-space: nowrap; }
+}
+
+@media screen and (max-width: 562px) {
+    .slider { height: 390px; }
+    .review-card { height: 370px; }
+}
+
+@media screen and (max-width: 932px) {
+    .faq summary { font-size: 1.15em; }
+}
