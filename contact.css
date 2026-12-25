@@ -665,5 +665,5 @@ iframe {
 @media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
 
 @media screen and (max-width: 562px) {
-    .contact-header .title { font-size: min(1.8em, 7.2vw); white-space: nowrap; }
+    .contact-header .title { font-size: min(2.1em, 8.2vw); white-space: nowrap; }
 }
