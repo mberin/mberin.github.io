@@ -507,7 +507,7 @@ svg {
     margin-bottom: 1em;
 }
 
-.review-source { position: absolute; right: 14px; bottom: 12px; padding: 3px 12px; border: 1px solid #e3e3ea; border-radius: 99px; font-size: .9em; color: #6b6b7b; }
+.review-source { position: absolute; right: 14px; bottom: 12px; padding: 3px 12px; border-radius: 99px; background-color: #ebe9ff; font-size: .9em; font-weight: 700; color: #1e1b42; }
 
 .learn-more-container {
     text-align: left;
