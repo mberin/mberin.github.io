@@ -507,6 +507,8 @@ svg {
     margin-bottom: 1em;
 }
 
+.review-source { display: inline-flex; align-items: center; gap: 6px; margin: 2px 0 6px; padding: 2px 10px; border: 1px solid #e3e3ea; border-radius: 99px; font-size: .8em; color: #6b6b7b; }
+
 .learn-more-container {
     text-align: left;
     width: 100%;
