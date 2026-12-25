@@ -621,3 +621,7 @@ h1 {
 @media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
 
 .info-container h2 { font-size: 1.5em; }
+
+@media screen and (max-width: 562px) {
+    .info-container .book-text h2 { font-size: min(1.5em, 6.4vw); white-space: nowrap; }
+}
