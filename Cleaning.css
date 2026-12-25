@@ -625,3 +625,5 @@ h1 {
 @media screen and (max-width: 562px) {
     .info-container .book-text h2 { font-size: min(1.7em, 6.5vw); white-space: nowrap; }
 }
+
+h1 .filipino { display: block; font-size: .6em; color: #6b6b7b; }
