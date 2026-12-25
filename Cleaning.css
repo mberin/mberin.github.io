@@ -614,3 +614,8 @@ h1 {
 
 
  
+
+.msg-btn { transition: transform .2s ease, filter .2s ease; }
+.msg-btn:hover, .msg-btn:focus-visible { transform: translateY(-3px) scale(1.08); filter: brightness(1.1); }
+.msg-btn:active { transform: scale(.96); }
+@media (prefers-reduced-motion: reduce) { .msg-btn { transition: none; } }
