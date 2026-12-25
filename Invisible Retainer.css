@@ -623,5 +623,5 @@ h1 {
 .info-container h2 { font-size: 1.5em; }
 
 @media screen and (max-width: 562px) {
-    .info-container .book-text h2 { font-size: min(1.5em, 6.4vw); white-space: nowrap; }
+    .info-container .book-text h2 { font-size: min(1.7em, 6.5vw); white-space: nowrap; }
 }
