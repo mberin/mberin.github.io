@@ -921,3 +921,8 @@ svg {
     .service-header .book-btn { width: 100%; text-align: center; }
     .book-btn .service-appoint-btn { display: inline-block; font-size: 1em; padding: 16px 24px; white-space: nowrap; }
 }
+
+@media screen and (max-width: 562px) {
+    .slider { height: 390px; }
+    .review-card { height: 370px; }
+}
