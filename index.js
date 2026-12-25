@@ -138,7 +138,7 @@ sidebar.insertBefore(sideFacebook, sideBook);
 
 const headerStyle = document.createElement('style');
 headerStyle.textContent = `
-    .small-nav .side-facebook { display: flex; justify-content: center; align-items: center; gap: 10px; padding: 16px 0; font-size: 1.1em; font-weight: 700; color: #1e1b42; text-decoration: none; }
+    .small-nav .side-facebook { flex-shrink: 0; width: 100%; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 16px 0; font-size: 1.1em; font-weight: 700; color: #1e1b42; text-decoration: none; }
     .small-nav .side-facebook i { color: #5d4fff; font-size: 1.4em; padding: 0; }
     @media screen and (max-width: 932px) {
         header .big-nav > a[href*="facebook.com"] { display: none; }
